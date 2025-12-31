@@ -1,0 +1,21 @@
+variable "ec2_instance_type" {
+
+        default = "t2.micro"
+        type = string
+
+}
+
+variable "ec2_ami_id" {
+
+       default = "ami-0f5fcdfbd140e4ab7"
+       type = string
+
+}
+
+variable "ec2_root_storage_size" {
+
+        default = 30
+        type = number 
+
+
+}

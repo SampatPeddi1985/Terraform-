@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.backup
+
+# SSH keys
+terra_key_ec2
+terra_key_ec2.pub
+
+# OS / Editor
+.DS_Store
+.vscode/
+
